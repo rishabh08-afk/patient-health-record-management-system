@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>View Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Health Record System</h2>
+        <a href="index.html">🏠 Dashboard</a>
+        <a href="add-patient.html">➕ Add Patient</a>
+        <a href="view-records.html">📋 View Records</a>
+    </div>
+
+    <div class="main">
+        <h1>Patient Records</h1>
+
+        <input type="text" id="search" placeholder="Search by patient name..." onkeyup="searchPatient()">
+
+        <table id="recordsTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Disease</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

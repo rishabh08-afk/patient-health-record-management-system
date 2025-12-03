@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard - Patient Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Health Record System</h2>
+        <a href="index.html">🏠 Dashboard</a>
+        <a href="add-patient.html">➕ Add Patient</a>
+        <a href="view-records.html">📋 View Records</a>
+    </div>
+
+    <div class="main">
+        <h1>Dashboard</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Patients</h3>
+                <p id="totalPatients">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Team Members</h3>
+                <p>3</p>
+            </div>
+        </div>
+
+        <h2 style="margin-top:40px;">Project By:</h2>
+        <ul style="font-size:18px; margin-top:10px;">
+            <li>Rishabh Rathore</li>
+            <li>Satyam Kumar</li>
+            <li>Saurabh Kumar</li>
+        </ul>
+
+    </div>
+
+    <script>
+        let records = JSON.parse(localStorage.getItem("patients")) || [];
+        document.getElementById("totalPatients").innerText = records.length;
+    </script>
+
+</body>
+
+</html>
